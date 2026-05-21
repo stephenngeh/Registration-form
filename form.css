@@ -1,0 +1,84 @@
+ .container{
+  display: flex;
+  justify-content: center;
+  
+
+}
+body{
+  background-color: aliceblue;
+}
+
+input{
+  padding-top: 8px;
+  padding-bottom: 8px;
+  border-color: rgb(137, 134, 134);
+  border-width: 1px ;
+  border-radius: 2px;
+ 
+}
+
+.container1{
+ background-color: white;
+}
+
+.container2{
+  padding-left: 25px;
+  padding-right: 25px;
+}
+
+.head{
+  text-align: center;
+  background-color: rgb(19, 50, 94);
+  color: white;
+  font-family: Arial;
+  padding-bottom: 8px;
+  padding-top: 8px;
+}
+
+.test{
+  display:flex ;
+  flex-direction: column;
+  float: right;
+  padding-left: 15px;
+  margin-bottom: 15px;
+  padding-bottom: 25px;
+  
+  
+}
+ .date{
+ display: flex;
+ flex-direction: column;
+ float: left;
+ margin-bottom: 15px;
+ padding-bottom: 25px;
+
+ }
+
+
+ .new-input{
+ display: flex;
+ flex-direction: column;
+ margin-bottom: 15px;
+ padding-bottom: 25px;
+
+ 
+ }
+
+ .option{
+  padding-left: 62px;
+  padding-right: 62px;
+  padding-bottom: 8px;
+  padding-top: 8px;
+  border-radius: 2px;
+ }
+
+button{
+  width: 100%;
+  padding-top: 9px;
+  padding-bottom: 9px;
+  border: none;
+  border-radius: 3px;
+ background-color: rgb(61, 117, 196);
+ color: white;
+ margin-bottom: 15px;
+}
